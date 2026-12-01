@@ -36,7 +36,7 @@ window.SHISHIR_DATA = {
     {
       "id": "all",
       "name": "All Work",
-      "count": 152
+      "count": 157
     },
     {
       "id": "events",
@@ -56,8 +56,8 @@ window.SHISHIR_DATA = {
       "id": "design",
       "name": "Design Studio",
       "folder": "desigines",
-      "desc": "Brand identity marks, social campaigns, event posters, merchandise design, and conceptual artwork.",
-      "count": 93
+      "desc": "Brand identity marks, social campaigns, event posters, merchandise design, architectural lighting, and conceptual artwork.",
+      "count": 98
     },
     {
       "id": "video",
@@ -3474,6 +3474,106 @@ window.SHISHIR_DATA = {
       ],
       "aspectRatio": "landscape",
       "aspectNumber": 1.97
+    },
+    {
+      "id": "ds-lighting-illuminated-modern-hotel",
+      "title": "Illuminated Modern Hotel Facade (Warm & Cool Accent)",
+      "category": "design",
+      "categoryName": "Design Studio",
+      "subCategory": "lighting",
+      "subCategoryName": "Lighting & Facade Design",
+      "image": "assets/img/designs/lighting/illuminated-modern-hotel.webp",
+      "thumb": "assets/img/designs/lighting/illuminated-modern-hotel-thumb.webp",
+      "desc": "Architectural exterior lighting visualization for a modern luxury hotel facade, pairing warm vertical column uplighting with cool white structural wash and landscape accent illumination.",
+      "tags": [
+        "Lighting",
+        "Architectural Lighting",
+        "Facade Design",
+        "Night Visualization",
+        "Creative Lab"
+      ],
+      "aspectRatio": "landscape",
+      "aspectNumber": 1.33
+    },
+    {
+      "id": "ds-lighting-modern-blue-facade",
+      "title": "Modern Blue Architectural Contour & Rib Lighting",
+      "category": "design",
+      "categoryName": "Design Studio",
+      "subCategory": "lighting",
+      "subCategoryName": "Lighting & Facade Design",
+      "image": "assets/img/designs/lighting/modern-blue-facade.webp",
+      "thumb": "assets/img/designs/lighting/modern-blue-facade-thumb.webp",
+      "desc": "Nighttime architectural lighting concept highlighting textured stone cladding and vertical colonnade fins through electric cobalt LED strip contours and cool white ground wash.",
+      "tags": [
+        "Lighting",
+        "Architectural Lighting",
+        "Cobalt LED",
+        "Facade Design",
+        "Creative Lab"
+      ],
+      "aspectRatio": "landscape",
+      "aspectNumber": 1.78
+    },
+    {
+      "id": "ds-lighting-nighttime-skyscraper-facade",
+      "title": "Nighttime Skyscraper Linear Outline Illumination",
+      "category": "design",
+      "categoryName": "Design Studio",
+      "subCategory": "lighting",
+      "subCategoryName": "Lighting & Facade Design",
+      "image": "assets/img/designs/lighting/nighttime-skyscraper-facade.webp",
+      "thumb": "assets/img/designs/lighting/nighttime-skyscraper-facade-thumb.webp",
+      "desc": "High-rise corporate tower facade lighting design featuring continuous warm linear LED outlining across stepped setbacks, vertical louver highlights, and illuminated podium entry.",
+      "tags": [
+        "Lighting",
+        "Skyscraper Facade",
+        "Linear LED",
+        "Architectural Lighting",
+        "Creative Lab"
+      ],
+      "aspectRatio": "portrait",
+      "aspectNumber": 0.94
+    },
+    {
+      "id": "ds-lighting-rainbow-lit-colosseum",
+      "title": "Multi-Spectrum Heritage Monument Illumination",
+      "category": "design",
+      "categoryName": "Design Studio",
+      "subCategory": "lighting",
+      "subCategoryName": "Lighting & Facade Design",
+      "image": "assets/img/designs/lighting/rainbow-lit-colosseum.webp",
+      "thumb": "assets/img/designs/lighting/rainbow-lit-colosseum-thumb.webp",
+      "desc": "Dynamic RGB architectural projection and arch-interior floodlighting study transforming a historic amphitheater into a vibrant spectrum showcase at night.",
+      "tags": [
+        "Lighting",
+        "RGB Projection",
+        "Heritage Illumination",
+        "Architectural Lighting",
+        "Creative Lab"
+      ],
+      "aspectRatio": "portrait",
+      "aspectNumber": 0.8
+    },
+    {
+      "id": "ds-lighting-vibrant-tricolor-hotel",
+      "title": "Vibrant Tricolor Hotel Exterior Lighting",
+      "category": "design",
+      "categoryName": "Design Studio",
+      "subCategory": "lighting",
+      "subCategoryName": "Lighting & Facade Design",
+      "image": "assets/img/designs/lighting/vibrant-tricolor-hotel.webp",
+      "thumb": "assets/img/designs/lighting/vibrant-tricolor-hotel-thumb.webp",
+      "desc": "Expressive chromatic facade lighting scheme applying synchronized magenta, violet, and electric blue RGB wall-washing across hotel bays with warm pedestrian hospitality lighting.",
+      "tags": [
+        "Lighting",
+        "RGB Wall Wash",
+        "Hospitality Lighting",
+        "Architectural Lighting",
+        "Creative Lab"
+      ],
+      "aspectRatio": "landscape",
+      "aspectNumber": 1.33
     }
   ],
   "experience": [

@@ -887,6 +887,17 @@ function initCategoryFilters() {
         opt.textContent = `${baseLabel} (${count})`;
       });
     }
+
+    // Dynamically update Design Studio subcategory counts
+    const designProjects = all.filter(p => p.category === 'design');
+    subcatBtns.forEach(sb => {
+      const subcat = sb.getAttribute('data-subcat');
+      const count = subcat === 'all'
+        ? designProjects.length
+        : designProjects.filter(p => p.subCategory === subcat).length;
+      const baseLabel = sb.textContent.replace(/\s*\(\d+\)$/, '').trim();
+      sb.textContent = `${baseLabel} (${count})`;
+    });
   }
 
   // Unified Category Selector Helper
@@ -1036,9 +1047,9 @@ function renderMasonry() {
     return true;
   });
 
-  // For Design Studio: ensure exact sequence (Social Media -> Raws -> Logos -> Custom Merch -> Banners)
+  // For Design Studio: ensure exact sequence (Lighting -> Social Media -> Raws -> Logos -> Custom Merch -> Banners)
   if (activeCategory === 'design' && activeSubcategory === 'all') {
-    const designTrackOrder = { 'social': 1, 'raws': 2, 'brand': 3, 'merch': 4, 'posters': 5 };
+    const designTrackOrder = { 'lighting': 1, 'social': 2, 'raws': 3, 'brand': 4, 'merch': 5, 'posters': 6 };
     filtered.sort((a, b) => {
       const orderA = designTrackOrder[a.subCategory] || 99;
       const orderB = designTrackOrder[b.subCategory] || 99;
